@@ -1,0 +1,606 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "EmmasHomebrew",
+				"abbreviation": "E's Hb",
+				"full": "Emma's Homebrew",
+				"version": "1",
+				"url": "https://github.com/VolothampGeddarm/General-Homebrew",
+				"authors": [
+					"Emma"
+				],
+				"color": "6262ff",
+				"colorNight": "6262ff"
+			}
+		]
+	},
+	"monster": [
+		{
+			"name": "The Redolent Rose",
+			"source": "EmmasHomebrew",
+			"page": 1,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"Half-Orc"
+				]
+			},
+			"alignment": [
+				"L",
+				"G"
+			],
+			"ac": [
+				{
+					"ac": 18,
+					"from": [
+						"{@item plate armor|phb|Plate armour}"
+					]
+				}
+			],
+			"hp": {
+				"formula": "9d10 + 21",
+				"average": 70
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 18,
+			"dex": 13,
+			"con": 16,
+			"int": 10,
+			"wis": 12,
+			"cha": 16,
+			"save": {
+				"str": "+7",
+				"con": "+6",
+				"wis": "+4",
+				"cha": "+6"
+			},
+			"passive": 11,
+			"languages": [
+				"Common",
+				"Orc"
+			],
+			"cr": "7",
+			"trait": [
+				{
+					"name": "Relentless Endurance",
+					"entries": [
+						"When you are reduced to 0 hit points but not killed outright, you can drop to 1 hit point instead. You can't use this feature again until you finish a long rest."
+					]
+				},
+				{
+					"name": "Divine Smite",
+					"entries": [
+						"When you hit a creature with a melee weapon attack, you can expend one spell slot to deal radiant damage to the target, in addition to the weapon's damage. The extra damage is {@dice 2d8} for a 1st-level spell slot, plus {@dice 1d8} for each spell level higher than 1st, to a maximum of {@dice 5d8}. The damage increases by {@dice 1d8} if the target is an undead or a fiend, to a maximum of {@dice 6d8}."
+					]
+				},
+				{
+					"name": "Great Weapon Master",
+					"entries": [
+						"Before you make a melee attack with a heavy weapon that you are proficient with, you can choose to take a -5 penalty to the attack roll. If the attack hits, you add +10 to the attack's damage."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The Redolent Rose makes two melee attacks or two ranged attacks."
+					]
+				},
+				{
+					"name": "Greatsword",
+					"entries": [
+						"{@atk mw} {@hit 7} to hit, reach 5 ft., one target. {@h}11 ({@damage 2d6 + 4}) slashing damage."
+					]
+				},
+				{
+					"name": "Greatsword (GWM)",
+					"entries": [
+						"{@atk mw} {@hit +2} to hit, reach 5 ft., one target. {@h}21 ({@damage 2d6 + 14}) Slashing damage."
+					]
+				},
+				{
+					"name": "Javelin",
+					"entries": [
+						"{@atk mw,rw} {@hit +7} to hit, reach 5 ft. or range 30/120 ft., one target. {@h}7 ({@damage 1d6 + 4}) Piercing damage."
+					]
+				}
+			],
+			"environment": [
+				"urban"
+			],
+			"soundClip": {
+				"type": "external",
+				"url": "https://5e.tools/audio/bestiary/gladiator.mp3"
+			},
+			"attachedItems": [
+				"greatsword|phb",
+				"javelin|phb"
+			],
+			"traitTags": [
+				"Brute"
+			],
+			"actionTags": [
+				"Multiattack",
+				"Parry"
+			],
+			"languageTags": [
+				"C",
+				"O"
+			],
+			"miscTags": [
+				"MW",
+				"MLW",
+				"RW",
+				"THW"
+			],
+			"hasFluff": true,
+			"token": {
+				"name": "Gladiator",
+				"source": "MM"
+			},
+			"fluff": {
+				"entries": [
+					{
+						"type": "entries",
+						"entries": [
+							{
+								"type": "entries",
+								"entries": [
+									"The Redolent Rose is a member of a small group of adventurers that call themselves 'The Knights of the Thorn'"
+								]
+							}
+						]
+					}
+				]
+			},
+			"skill": {
+				"persuasion": "+6",
+				"athletics": "+7",
+				"intimidation": "+6"
+			},
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"senseTags": [
+				"D"
+			],
+			"spellcasting": [
+				{
+					"name": "Spellcasting",
+					"headerEntries": [
+						"The Redolent Rose is a 7th level Oath of Glory Paladin. He has the following spells prepared:"
+					],
+					"spells": {
+						"1": {
+							"spells": [
+								"{@spell bless}",
+								"{@spell compelled duel}",
+								"{@spell guiding bolt}",
+								"{@spell heroism}",
+								"{@spell shield of faith}"
+							],
+							"slots": 4
+						},
+						"2": {
+							"spells": [
+								"{@spell enhance ability}",
+								"{@spell magic weapon}",
+								"{@spell prayer of healing}",
+								"{@spell warding bond}"
+							],
+							"slots": 3
+						}
+					},
+					"type": "spellcasting"
+				}
+			],
+			"spellcastingTags": [
+				"CP"
+			],
+			"reaction": [
+				{
+					"name": "Interception",
+					"entries": [
+						"When a creature you can see hits a target, other than you, within 5 feet of you with an attack, you can use your reaction to reduce the damage the target takes by {@dice 1d10 + 3}. "
+					]
+				}
+			],
+			"bonus": [
+				{
+					"name": "Channel Divinity: Inspiring Smite",
+					"entries": [
+						"Immediately after you deal damage to a creature with your Divine Smite feature, you can use your Channel Divinity as a bonus action and distribute temporary hit points to creatures of your choice within 30 feet of you, which can include you. The total number of temporary hit points equals {@dice 2d8 + 7}, divided among the chosen creatures however you like"
+					]
+				}
+			],
+			"damageTags": [
+				"P",
+				"S"
+			],
+			"damageTagsSpell": [
+				"R"
+			],
+			"savingThrowForcedSpell": [
+				"wisdom"
+			]
+		},
+		{
+			"name": "The Halcyon Holly",
+			"source": "EmmasHomebrew",
+			"page": 2,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"Half-Elf"
+				]
+			},
+			"alignment": [
+				"N",
+				"G"
+			],
+			"ac": [
+				{
+					"ac": 14,
+					"from": [
+						"{@item leather armor|phb}"
+					]
+				},
+				{
+					"ac": 16,
+					"condition": "with {@spell barkskin}",
+					"braces": true
+				}
+			],
+			"hp": {
+				"formula": "9d8 + 21",
+				"average": 61
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 14,
+			"dex": 16,
+			"con": 15,
+			"int": 12,
+			"wis": 18,
+			"cha": 11,
+			"passive": 17,
+			"languages": [
+				"Common",
+				"Druidic",
+				"Sylvan"
+			],
+			"cr": "7",
+			"spellcasting": [
+				{
+					"name": "Spellcasting",
+					"headerEntries": [
+						"The Halcyon Holly is a 7th-level spellcaster. Its spellcasting ability is Wisdom (spell save {@dc 15}, {@hit 7} to hit with spell attacks). She has the following druid spells prepared:"
+					],
+					"spells": {
+						"0": {
+							"spells": [
+								"{@spell druidcraft}",
+								"{@spell produce flame}",
+								"{@spell shillelagh}",
+								"{@spell thorn whip}"
+							]
+						},
+						"1": {
+							"spells": [
+								"{@spell entangle}",
+								"{@spell thunderwave}"
+							],
+							"slots": 4
+						},
+						"2": {
+							"spells": [
+								"{@spell barkskin}",
+								"{@spell moonbeam}",
+								"{@spell spike growth}"
+							],
+							"slots": 3
+						},
+						"3": {
+							"spells": [
+								"{@spell aura of vitality}",
+								"{@spell conjure animals}",
+								"{@spell daylight}",
+								"{@spell revivify}"
+							],
+							"slots": 3
+						},
+						"4": {
+							"spells": [
+								"{@spell blight}",
+								"{@spell wall of fire}"
+							],
+							"slots": 2
+						}
+					},
+					"ability": "wis",
+					"type": "spellcasting"
+				}
+			],
+			"action": [
+				{
+					"name": "Quarterstaff",
+					"entries": [
+						"{@atk mw} {@hit 5} to hit ({@hit 7} to hit with shillelagh), reach 5 ft., one target. {@h}5 ({@damage 1d6 + 2}) bludgeoning damage, 7 ({@damage 1d8 + 2}) bludgeoning damage if wielded with two hands, or 9 ({@damage 1d8 + 4}) bludgeoning damage with {@spell shillelagh}."
+					]
+				}
+			],
+			"soundClip": {
+				"type": "external",
+				"url": "https://5e.tools/audio/bestiary/druid.mp3"
+			},
+			"attachedItems": [
+				"quarterstaff|phb"
+			],
+			"languageTags": [
+				"C",
+				"DU",
+				"S"
+			],
+			"spellcastingTags": [
+				"CD"
+			],
+			"miscTags": [
+				"MW",
+				"MLW"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true,
+			"token": {
+				"name": "Druid",
+				"source": "MM"
+			},
+			"fluff": {
+				"entries": [
+					{
+						"type": "entries",
+						"entries": [
+							{
+								"type": "entries",
+								"entries": [
+									"The Halcyon Holly is a member of a small group of adventurers that call themselves 'The Knights of the Thorn."
+								]
+							}
+						]
+					}
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://5e.tools/img/bestiary/MM/Druid.webp"
+						}
+					}
+				]
+			},
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"senseTags": [
+				"D"
+			],
+			"save": {
+				"wis": "+7",
+				"int": "+4"
+			},
+			"skill": {
+				"insight": "+7",
+				"perception": "+7",
+				"animal handling": "+7"
+			},
+			"bonus": [
+				{
+					"name": "Wildshape",
+					"entries": [
+						"{@filter Max CR: 2. No Flying Speed|bestiary|Challenge Rating=[&0;&2]|type=beast|miscellaneous=!swarm|speed type=!fly}. Your attacks in beast form count as magical for the purpose of overcoming resistance and immunity to nonmagical attacks and damage",
+						"Examples: {@creature Terror Bird|talesfromtheshadows}, {@creature Polar Bear}, {@creature Giant Constrictor Snake}, {@creature Hunter Shark}"
+					]
+				}
+			],
+			"damageTags": [
+				"B"
+			],
+			"damageTagsSpell": [
+				"F",
+				"N",
+				"P",
+				"R",
+				"T"
+			],
+			"savingThrowForcedSpell": [
+				"constitution",
+				"dexterity",
+				"strength"
+			]
+		},
+		{
+			"name": "Skitterhaunt Bulette",
+			"source": "EmmasHomebrew",
+			"page": 3,
+			"size": [
+				"L"
+			],
+			"type": "ooze",
+			"alignment": [
+				"U"
+			],
+			"ac": [
+				{
+					"ac": 17,
+					"from": [
+						"natural armor"
+					]
+				}
+			],
+			"hp": {
+				"formula": "10d10 + 40",
+				"average": 95
+			},
+			"speed": {
+				"walk": 30,
+				"burrow": 30
+			},
+			"str": 17,
+			"dex": 11,
+			"con": 19,
+			"int": 2,
+			"wis": 7,
+			"cha": 1,
+			"senses": [
+				"blindsight 60 ft. (blind beyond this radius)"
+			],
+			"passive": 8,
+			"cr": "5",
+			"trait": [
+				{
+					"name": "Standing Leap",
+					"entries": [
+						"The bulette's long jump is up to 30 feet and its high jump is up to 15 feet, with or without a running start."
+					]
+				},
+				{
+					"name": "Broken Shell",
+					"entries": [
+						"A creature that hits the skitterhaunt with a melee attack while within 5 feet of it takes 4 ({@damage 1d8}) acid damage."
+					]
+				},
+				{
+					"name": "Ooze Nature",
+					"entries": [
+						"The skitterhaunt Bulette doesn't require sleep"
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Bite",
+					"entries": [
+						"{@atk mw} {@hit 7} to hit, reach 5 ft., one target. {@h}30 ({@damage 4d12 + 3}) piercing damage."
+					]
+				},
+				{
+					"name": "Deadly Leap",
+					"entries": [
+						"If the bulette jumps at least 15 feet as part of its movement, it can then use this action to land on its feet in a space that contains one or more other creatures. Each of those creatures must succeed on a {@dc 16} Strength or Dexterity saving throw (target's choice) or be knocked {@condition prone} and take 14 ({@damage 3d6 + 4}) bludgeoning damage plus 14 ({@damage 3d6 + 4}) slashing damage. On a successful save, the creature takes only half the damage, isn't knocked {@condition prone}, and is pushed 5 feet out of the bulette's space into an unoccupied space of the creature's choice. If no unoccupied space is within range, the creature instead falls {@condition prone} in the bulette's space."
+					]
+				},
+				{
+					"name": "Acid Spray {@recharge}",
+					"entries": [
+						"The skitterhaunt Bulette spits acid in a 30-foot line that is 5 feet wide. Each creature in that line must make a {@dc 14} Dexterity saving throw, taking 18 ({@damage 4d8}) acid damage on a failed save, or half as much damage on a successful one."
+					]
+				}
+			],
+			"environment": [
+				"mountain",
+				"grassland",
+				"hill"
+			],
+			"soundClip": {
+				"type": "external",
+				"url": "https://5e.tools/audio/bestiary/bulette.mp3"
+			},
+			"senseTags": [
+				"B"
+			],
+			"miscTags": [
+				"MW",
+				"AOE"
+			],
+			"conditionInflict": [
+				"prone"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true,
+			"token": {
+				"name": "Bulette",
+				"source": "MM"
+			},
+			"fluff": {
+				"name": "Bulette",
+				"source": "MM",
+				"entries": [
+					{
+						"type": "entries",
+						"entries": [
+							{
+								"type": "entries",
+								"entries": [
+									"A bulette is a massive predator that terrorizes any lands it inhabits. Also called a \"land shark,\" it lives only to feed. Irascible and rapacious, bulettes fear no other creature, and they attack with no regard for superior numbers or strength.",
+									{
+										"name": "Underground Hunters",
+										"type": "entries",
+										"entries": [
+											"Bulettes use their powerful claws to tunnel through the earth when they hunt. Heedless of obstruction, they uproot trees, cause landslides in loose slopes, and leave sinkholes behind them. When vibrations in the soil and rock alert a bulette to movement, it shoots to the surface, its jaws spread wide as it attacks."
+										]
+									},
+									{
+										"name": "Wandering Monster",
+										"type": "entries",
+										"entries": [
+											"A bulette ranges across temperate lands, feeding on any animals and humanoids it comes across. These creatures dislike dwarf and elf flesh, although they often kill them before realizing what they are. A bulette loves halfling meat the most, and it is never happier than when chasing plump halflings across an open field.",
+											"A bulette has no lair, but roams a hunting territory up to thirty miles wide. Its sole criterion for territory is availability of food, and when it has eaten everything in an area, a bulette moves on. These creatures often home in on humanoid settlements, terrorizing them until their panicked residents have fled, or until the bulette is slain.",
+											"All creatures shun bulettes, which treat anything that moves as food-even other predators and bulettes. Bulettes come together only to mate, resulting in a bloody act of claws and teeth that usually ends with the male's death and consumption."
+										]
+									},
+									{
+										"name": "Arcane Creation",
+										"type": "entries",
+										"entries": [
+											"Some sages believe the bulette is the result of a mad wizard's experiments at crossbreeding snapping turtles and armadillos, within fusions of demon ichor. Bulettes have been thought to be extinct at different times, but after years without a sighting, the creatures inevitably reappear. Because their young are almost never seen, some sages suspect that bulettes maintain secret nesting grounds from which adults strike out into the world."
+										]
+									}
+								]
+							}
+						]
+					}
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "internal",
+							"path": "bestiary/MM/Bulette.webp"
+						}
+					}
+				]
+			},
+			"conditionImmune": [
+				"blinded",
+				"charmed",
+				"deafened",
+				"exhaustion",
+				"frightened",
+				"prone"
+			],
+			"immune": [
+				"acid"
+			],
+			"damageTags": [
+				"A",
+				"B",
+				"P",
+				"S"
+			],
+			"savingThrowForced": [
+				"dexterity"
+			]
+		}
+	]
+}
